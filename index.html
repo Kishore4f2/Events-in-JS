@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+        }
+        #datacontainer {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            box-sizing: border-box;
+        }
+        .btnR {
+            background-color: #b70f0f;
+            width: 100px;
+            height: 30px;
+            font-size: large;
+            color: wheat;
+            border-radius: 10px;
+        }
+        .card {
+            background-color: lavenderblush;
+            border: 1px solid #b70f0f;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        #btn {
+            background-color: antiquewhite;
+            font-size: large;
+            width: 200px;
+            height: 40px;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+    
+    
+    <!-- <button id="btn1">Click Me 1</button>
+    <button id="btn2">Click Me 2</button>
+    <button id="btn3">Remove</button> --> 
+
+    <button id="btn">GetData</button>
+
+    <div id="datacontainer"></div>
+    
+    <script src="./script.js"></script>
+    
+</body>
+</html>
